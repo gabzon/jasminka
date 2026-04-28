@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+
+<html class="light" lang="hr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-container": "#8c6f4d",
+                    "secondary-container": "#f4dfcb",
+                    "surface-container-high": "#eae8e3",
+                    "tertiary": "#725737",
+                    "primary-fixed": "#dee5cf",
+                    "on-secondary-container": "#716252",
+                    "error": "#ba1a1a",
+                    "surface-container-low": "#f5f3ee",
+                    "surface-tint": "#5a614f",
+                    "primary": "#585e4d",
+                    "inverse-on-surface": "#f2f1ec",
+                    "on-secondary-fixed-variant": "#524436",
+                    "surface": "#fbf9f4",
+                    "tertiary-fixed": "#ffddb7",
+                    "surface-container": "#f0eee9",
+                    "outline": "#767870",
+                    "surface-variant": "#e4e2dd",
+                    "tertiary-fixed-dim": "#e4c199",
+                    "on-tertiary-container": "#fffbff",
+                    "on-surface": "#1b1c19",
+                    "surface-container-highest": "#e4e2dd",
+                    "secondary-fixed": "#f4dfcb",
+                    "on-primary-container": "#f9ffea",
+                    "on-tertiary": "#ffffff",
+                    "outline-variant": "#c6c7be",
+                    "on-error": "#ffffff",
+                    "surface-bright": "#fbf9f4",
+                    "on-primary-fixed": "#171d10",
+                    "on-primary-fixed-variant": "#424939",
+                    "on-tertiary-fixed": "#2a1801",
+                    "error-container": "#ffdad6",
+                    "on-primary": "#ffffff",
+                    "on-secondary": "#ffffff",
+                    "inverse-primary": "#c2c9b4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#5a4224",
+                    "primary-container": "#707765",
+                    "inverse-surface": "#30312e",
+                    "on-background": "#1b1c19",
+                    "background": "#fbf9f4",
+                    "secondary-fixed-dim": "#d7c3b0",
+                    "primary-fixed-dim": "#c2c9b4",
+                    "surface-dim": "#dbdad5",
+                    "secondary": "#6b5c4c",
+                    "on-secondary-fixed": "#241a0e",
+                    "on-surface-variant": "#454840"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-md": "32px",
+                    "container-max": "1200px",
+                    "stack-sm": "16px",
+                    "section-padding": "120px",
+                    "unit": "8px",
+                    "stack-lg": "64px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg": ["Noto Serif"],
+                    "label-sm": ["Manrope"],
+                    "headline-xl": ["Noto Serif"],
+                    "headline-md": ["Noto Serif"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"]
+            },
+            "fontSize": {
+                    "headline-lg": ["36px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .form-input-focus:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(125, 130, 113, 0.2);
+            border-color: #7D8471;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#F5F5F0]/90 dark:bg-stone-900/90 backdrop-blur-md border-b border-stone-200/50 shadow-sm shadow-stone-200/20">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-[1200px] mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#7D8471]">menu</span>
+<span class="font-serif italic text-xl tracking-widest text-[#7D8471] dark:text-[#A4AC96]">Shiatsu Zagreb</span>
+</div>
+<div class="hidden md:flex gap-8">
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#7D8471] transition-colors" href="#">Naslovnica</a>
+<a class="font-serif text-sm tracking-wide text-stone-500 hover:text-[#7D8471] transition-colors" href="#">Usluge</a>
+<a class="font-serif text-sm tracking-wide underline underline-offset-4 decoration-[#7D8471] text-[#7D8471]" href="#">Kontakt</a>
+</div>
+<div class="font-serif tracking-tight text-[#4A4A45] text-sm font-medium">EN | HR</div>
+</div>
+</nav>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="max-w-[1200px] mx-auto px-6 mb-20 text-center">
+<h1 class="font-headline-xl text-headline-xl text-primary mb-4">Kontaktirajte nas</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto italic">
+                Pronađite svoj mir u srcu Zagreba. Rezervirajte termin ili nam pošaljite upit.
+                <br/><span class="text-sm opacity-70">Find your peace in the heart of Zagreb. Book an appointment or send an inquiry.</span>
+</p>
+</section>
+<!-- Main Grid -->
+<section class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<!-- Booking Form & Direct Contact -->
+<div class="lg:col-span-7 space-y-12">
+<div class="bg-surface-container-low p-8 md:p-12 rounded-2xl shadow-sm">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Pošaljite poruku / Send a message</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-outline">Ime i Prezime / Full Name</label>
+<input class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors form-input-focus" placeholder="Ana Anić" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-outline">Email adresa</label>
+<input class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors form-input-focus" placeholder="ana@email.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-outline">Usluga / Service</label>
+<select class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors form-input-focus appearance-none">
+<option>Shiatsu Tretman (60 min)</option>
+<option>Shiatsu Tretman (90 min)</option>
+<option>Konzultacije / Consultation</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm uppercase text-outline">Poruka / Message</label>
+<textarea class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors form-input-focus" placeholder="Kako vam možemo pomoći?" rows="4"></textarea>
+</div>
+<button class="bg-primary text-on-primary font-serif px-10 py-4 rounded-full hover:bg-primary-container transition-all shadow-md active:scale-95" type="submit">
+                            Pošalji upit / Send Inquiry
+                        </button>
+</form>
+</div>
+<!-- Contact Details Bento -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-8 border border-outline-variant rounded-2xl hover:bg-surface-container transition-colors group">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">mail</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Email</h3>
+<p class="font-body-md text-on-surface-variant">info@shiatsuzagreb.hr</p>
+</div>
+<div class="p-8 border border-outline-variant rounded-2xl hover:bg-surface-container transition-colors group">
+<span class="material-symbols-outlined text-primary mb-4 text-3xl">call</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Telefon</h3>
+<p class="font-body-md text-on-surface-variant">+385 91 123 4567</p>
+</div>
+<div class="md:col-span-2 p-8 bg-secondary-container/30 rounded-2xl flex items-center justify-between">
+<div>
+<h3 class="font-headline-md text-headline-md text-tertiary mb-1">Brzi odgovor putem WhatsApp-a</h3>
+<p class="text-sm text-on-secondary-container">Dostupni smo za vaša pitanja radnim danom 09-19h.</p>
+</div>
+<a class="bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:opacity-90 transition-opacity" href="#">
+<img alt="WhatsApp" class="w-8 h-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtwhBaVj9I_KuaXNsPRIy-ssT9w_NbFFt8kcGcJUyeWWiYjK51MuycpB9uvL4zDgrv6PT2KDfwK-dGBKuE8cIqxU5edOjz20_K3EJWcB4SAMgD1RwzH4SaskVtnLhrejFWNS869pnLa_G14Q87LNFNmTY6PImk1EIFG3ajx7oWQi95p6gzs7srO8yeF_bzbSOu0OnunAevNcsWzxmdU75CTcuDPDUHKef9CYBpO1LmP7FL6JZ-439hGxR4hj5ZMf0HcwYGkQeVTf0"/>
+</a>
+</div>
+</div>
+</div>
+<!-- Location & Instagram -->
+<div class="lg:col-span-5 space-y-12">
+<!-- Location -->
+<div class="space-y-6">
+<h2 class="font-headline-md text-headline-md text-primary">Gdje se nalazimo / Location</h2>
+<div class="rounded-2xl overflow-hidden aspect-square border border-outline-variant relative">
+<img class="w-full h-full object-cover grayscale-[0.5]" data-alt="A stylized minimalist map of Zagreb showing a boutique wellness studio location near Zrinjevac park with soft earth tones." data-location="Zagreb" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGT-ShF-8Km49NXQwGsk9wHOHnYic4jx3FakCkSmyJ2Gdotr67iXqVto9GpvQgcE_Rd7ycGRdHjOLFnOgX5eeIYziHehRQQkMWLhNzGshLLYTK43DCF0Sk5-Mmnt23ki1t96fpC6GzijpjXXkIoeP-7qmgQ6IBKaIaWOdnWwFVPCuMlkMWb4UwQsGoS3owh0FA1-c9wfpkrwG8AR2ale6_Dz4mMelN9z8stB3Q3Q1Hvs7CxMZ-_5sE07a1mBeEkzrLwTBtDrBEWgg"/>
+<div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+<div class="bg-white p-4 rounded-xl shadow-2xl flex items-center gap-3">
+<span class="material-symbols-outlined text-error" data-weight="fill">location_on</span>
+<div>
+<p class="font-bold text-sm">Shiatsu Zagreb</p>
+<p class="text-xs text-stone-500">Ulica Miramarska 12, Zagreb</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4">
+<span class="material-symbols-outlined text-primary">directions_walk</span>
+<p class="text-sm text-on-surface-variant">
+                            Nalazimo se u mirnom dvorištu u blizini Glavnog kolodvora. Parking osiguran za klijente.
+                            <br/><span class="italic opacity-70">Located in a quiet courtyard near the Main Station. Client parking available.</span>
+</p>
+</div>
+</div>
+<!-- Instagram Feed Preview -->
+<div class="space-y-6 pt-8 border-t border-outline-variant">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-primary">Instagram @shiatsuzagreb</h2>
+<span class="material-symbols-outlined text-tertiary">open_in_new</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square rounded-lg overflow-hidden group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close up of hands performing shiatsu massage on a person's back, soft linen sheets, zen atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBY5yP6Q70sQDu-myfBwuoGUfKuyPZ3l-1WvXLdVW05FY_PxzWpYcucRq9-ltsfilzx2EBBpPSTs4cMbLrMEFTf-syn51axTOxbuhDkL06GUANtNg_XR5hM9OenoFTJq-poU27C-PQSb2RIMrI-H6WzHvUwwDudtZ2rhTBunw4DRyxcR8g9FS5NP26IhBD9GUnidx0FVZkkM88elSOlY8UoJ-Y6gHVvJNi_4BRxTGy0zb_jfEU_aVqN53VDxwXczSfzBnt3GmsyjyA"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A tranquil massage room with a tatami mat, bamboo plants, and soft warm afternoon sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzDe3QoBU89cUv6wmdga8poYrKQtJvowoU2GK-ZdxEN_VTGo9iwDseF38qLu4IyRdO4g-bYLBZoWyLDGRke4G_NFbZQ1SCAFMxz4F9ixUqLj9EL086smvfArsFFswZtGHhIKTo8W6qxO4_S5aNBLds8fSwWAJCahDx91zeREmV0D-s-lLrRxkuxgeRiQvpEy98Pv8FW0Ex5ILgnbO1aGQ4ENcWnVrAJtUd5ymRX589E9Q-keGfh1SptLyAxz_tjgrfdc-YOfVUv8A"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Natural elements: smooth stones and a small bowl of essential oils on a wooden surface with soft lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3Kp5DfFFm0TsB8Q67tXvBSlIHddWnSuCKIoqV3lOdfV3fLUYBRyemKjyFB8lfpX9Vg1oHUMsDaIt7YCzQCdi6ShnnPnqh1Nhmfh5W_uO9cBng4nGQI1uUxkRLfIbqBoCpoqhEgee0gGIhdCuHmNBvZl0AqRo6nR2xyos3LckLxvTPA5pCj9lSbze8DOXrytDoe9N-z5FXUbpzKgCzMa5gM8W25GLnf3pfMmpWc9Hb285CE6x0C_zQMptvPHbW-IHbXRaVq17WjGc"/>
+</div>
+<div class="aspect-square rounded-lg overflow-hidden group relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A woman in a peaceful meditation pose, soft focus, natural lighting, wearing organic linen clothes." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHYoqE6CEdLgFyGUyXiATH0DbTQ1cUzwn6RPDIQGMTS1n5_uCMta9rHKRccf6xTaPpP3ua8fu5lvDBzxdXY1f7Wz7ZzQE6Rx090HiEJUwb1fV-i7iv8K3igKeMEcv290utSslSfxDkcEjp_fe3VwZuATe7PVwH25oFgTBjLSfcJZFmRZYrlQywbsLt4oY76xIGfskySXtniH13Hb_I0GRVFW6XIoR6wSPFlqOSalHVnKt6gTgBZFIQlCWqRCYUgW6MOMDY2YKk9hc"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-32 bg-[#EFEFE9] dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800">
+<div class="max-w-[1200px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div>
+<div class="font-serif text-2xl text-[#7D8471] mb-4">Shiatsu Zagreb</div>
+<p class="font-serif text-sm leading-relaxed text-stone-600 dark:text-stone-400">
+                    Holistički pristup zdravlju i opuštanju u srcu metropole. Harmonizirajte svoje tijelo i duh.
+                </p>
+</div>
+<div>
+<h4 class="font-serif font-bold text-[#7D8471] mb-6">Navigacija</h4>
+<ul class="space-y-3 font-serif text-sm">
+<li><a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">Usluge</a></li>
+<li><a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">O nama</a></li>
+<li><a class="text-[#7D8471] font-semibold" href="#">Kontakt</a></li>
+<li><a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">Privatnost</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-serif font-bold text-[#7D8471] mb-6">Pratite nas</h4>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-[#7D8471] flex items-center justify-center text-[#7D8471] hover:bg-[#7D8471] hover:text-white transition-all" href="#">FB</a>
+<a class="w-10 h-10 rounded-full border border-[#7D8471] flex items-center justify-center text-[#7D8471] hover:bg-[#7D8471] hover:text-white transition-all" href="#">IG</a>
+</div>
+<p class="mt-8 font-serif text-sm text-stone-500">© 2024 Shiatsu Zagreb Wellness. Sva prava pridržana.</p>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-2xl bg-[#7D8471] dark:bg-stone-800 shadow-[0_-4px_20px_rgba(125,132,113,0.15)]">
+<div class="flex justify-around items-center w-full pb-safe">
+<a class="flex flex-col items-center justify-center text-white/80 py-3 font-serif font-medium tracking-wide hover:bg-[#6A715F] transition-colors" href="#">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] mt-1">Rezerviraj / Book</span>
+</a>
+<a class="flex flex-col items-center justify-center text-white/80 py-3 font-serif font-medium tracking-wide hover:bg-[#6A715F] transition-colors" href="#">
+<span class="material-symbols-outlined">location_on</span>
+<span class="text-[10px] mt-1">Lokacija</span>
+</a>
+</div>
+</nav>
+</body></html>

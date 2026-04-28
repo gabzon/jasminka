@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="hr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shiatsu Zagreb | From burnout to balance</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,700;1,400&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#8c6f4d",
+                        "secondary-container": "#f4dfcb",
+                        "surface-container-high": "#eae8e3",
+                        "tertiary": "#725737",
+                        "primary-fixed": "#dee5cf",
+                        "on-secondary-container": "#716252",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f5f3ee",
+                        "surface-tint": "#5a614f",
+                        "primary": "#585e4d",
+                        "inverse-on-surface": "#f2f1ec",
+                        "on-secondary-fixed-variant": "#524436",
+                        "surface": "#fbf9f4",
+                        "tertiary-fixed": "#ffddb7",
+                        "surface-container": "#f0eee9",
+                        "outline": "#767870",
+                        "surface-variant": "#e4e2dd",
+                        "tertiary-fixed-dim": "#e4c199",
+                        "on-tertiary-container": "#fffbff",
+                        "on-surface": "#1b1c19",
+                        "surface-container-highest": "#e4e2dd",
+                        "secondary-fixed": "#f4dfcb",
+                        "on-primary-container": "#f9ffea",
+                        "on-tertiary": "#ffffff",
+                        "outline-variant": "#c6c7be",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#fbf9f4",
+                        "on-primary-fixed": "#171d10",
+                        "on-primary-fixed-variant": "#424939",
+                        "on-tertiary-fixed": "#2a1801",
+                        "error-container": "#ffdad6",
+                        "on-primary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "inverse-primary": "#c2c9b4",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#5a4224",
+                        "primary-container": "#707765",
+                        "inverse-surface": "#30312e",
+                        "on-background": "#1b1c19",
+                        "background": "#fbf9f4",
+                        "secondary-fixed-dim": "#d7c3b0",
+                        "primary-fixed-dim": "#c2c9b4",
+                        "surface-dim": "#dbdad5",
+                        "secondary": "#6b5c4c",
+                        "on-secondary-fixed": "#241a0e",
+                        "on-surface-variant": "#454840"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-md": "32px",
+                        "container-max": "1200px",
+                        "stack-sm": "16px",
+                        "section-padding": "120px",
+                        "unit": "8px",
+                        "stack-lg": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Noto Serif"],
+                        "label-sm": ["Manrope"],
+                        "headline-xl": ["Noto Serif"],
+                        "headline-md": ["Noto Serif"],
+                        "body-md": ["Manrope"],
+                        "body-lg": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["36px", {"lineHeight": "1.3", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .organic-shape-1 {
+            border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+        }
+        .soft-fade {
+            mask-image: linear-gradient(to bottom, black 80%, transparent 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#F5F5F0]/90 backdrop-blur-md border-b border-stone-200/50 shadow-sm shadow-stone-200/20">
+<div class="max-w-[1200px] mx-auto px-6 py-4 flex justify-between items-center w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#7D8471]" data-icon="menu">menu</span>
+<span class="font-serif italic text-xl tracking-widest text-[#7D8471]">Shiatsu Zagreb</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center font-serif text-[#4A4A45]">
+<a class="underline underline-offset-4 decoration-[#7D8471] text-[#7D8471]" href="#">Početna</a>
+<a class="text-stone-500 hover:text-[#7D8471] transition-colors" href="#about">Shiatsu</a>
+<a class="text-stone-500 hover:text-[#7D8471] transition-colors" href="#tretmani">Tretmani</a>
+<a class="text-stone-500 hover:text-[#7D8471] transition-colors" href="#kontakt">Kontakt</a>
+</nav>
+<div class="font-serif tracking-tight text-[#4A4A45]">
+<span class="hover:opacity-80 transition-opacity cursor-pointer">EN | HR</span>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[751px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Japanese stone garden" class="w-full h-full object-cover opacity-60" data-alt="zen garden with smooth gray stones on raked white sand, soft morning light, minimalist peaceful aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPeEcjd55hgdF3PUcrDAEUhecKTJJkQIK83eawhI6-IXeybAkzU_oHVqn7E13gJ-jzBLAWdYOyu1JTdueVP8Todq2dRcfyhDU_1XHcKO_e3azdMsZJK6sqIzPxayGBFUMf_WqoYChMePtTVAx4VtKqTZKlWG9HLdcnuBIWs88KOW_dIcYMWMEkXYWHWwDN6xO-kYQG_aMKsiMw4ERM1y_dfLSsIIgbEg0H-BniOG7besYq9R1eR30Gx2TW3jKfOTSEt-5jgMAP3YM"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-[1200px] mx-auto px-8 w-full">
+<div class="max-w-2xl">
+<span class="font-label-sm text-label-sm text-primary tracking-[0.2em] mb-4 block">DOBRODOŠLI / WELCOME</span>
+<h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-tight">
+                        From burnout to balance through Shiatsu.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                        Pronađite mir u samom srcu Zagreba. Tradicionalna japanska vještina doticaja za vašu modernu ravnotežu.
+                        <span class="block mt-2 italic text-sm opacity-70">Find peace in the heart of Zagreb. Traditional Japanese art of touch for your modern balance.</span>
+</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-sm hover:bg-primary-container transition-all shadow-lg shadow-primary/20">
+                            Rezerviraj tretman / Book a Treatment
+                        </button>
+<button class="border border-outline text-primary px-8 py-4 rounded-full font-label-sm hover:bg-surface-variant transition-all">
+                            Saznaj više / Learn More
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- About Shiatsu Section -->
+<section class="py-[120px] bg-surface-container-low" id="about">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 relative">
+<div class="organic-shape-1 bg-primary-fixed w-full aspect-square absolute -top-8 -left-8 -z-10 opacity-30"></div>
+<img alt="Shiatsu treatment session" class="rounded-3xl shadow-2xl w-full object-cover aspect-[4/5]" data-alt="Close up of therapist hands performing gentle pressure on a person's shoulder through soft linen cloth, warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7Yynrk_VWoe_3vdMupN837AIMCdPc2-TiBUcqqW5KaNr7fHjJUVlSg8lYFNpKFqiMzaHamRuHa7KZhwIFZ4_fTgIlhsOjC0VGI8v5CpLy_K2IO96hCn_j_YvLaAFjhMIzMXf334EKw1NEdhhwk2e8lSwDo9KlnjvhN1v-K5CTvIq7Yg8-h3tzzmRKdV-O4cWO063zzAaUS1rvODPO7V2TnTv0GXN6ICqfi0F8oDyPYfDX0bjDkDFrUULvip0oONoIBLtzRmZVEMo"/>
+</div>
+<div class="md:col-span-7">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-8">Što je Shiatsu? / What is Shiatsu?</h2>
+<div class="space-y-6 text-on-surface-variant">
+<p class="font-body-lg text-body-lg italic text-primary">"Liječenje dodirom koje sluša."</p>
+<p class="font-body-md text-body-md">
+                                Shiatsu je holistička metoda koja potječe iz Japana, a temelji se na principima tradicionalne kineske medicine. Kroz nježan pritisak palčevima, dlanovima i laktovima, potičemo prirodnu sposobnost tijela na samoiscijeljenje.
+                            </p>
+<p class="font-body-md text-body-md opacity-80 border-l-2 border-primary-fixed pl-6 italic">
+                                Shiatsu is a holistic method originating from Japan, based on the principles of Traditional Chinese Medicine. Through gentle pressure with thumbs, palms, and elbows, we stimulate the body's natural self-healing capacity.
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Bento Grid -->
+<section class="py-[120px] bg-background">
+<div class="max-w-[1200px] mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Dobrobiti tretmana / Benefits</h2>
+<p class="text-on-surface-variant">Put do cjelovitog zdravlja / Your path to holistic health</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Stress Card -->
+<div class="bg-surface-container rounded-[2rem] p-8 flex flex-col items-center text-center hover:shadow-lg transition-all border border-stone-200/30">
+<div class="w-16 h-16 bg-primary-fixed rounded-full flex items-center justify-center mb-6 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="air">air</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Stres i tjeskoba</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Otpuštanje nakupljene napetosti i smirenje živčanog sustava.</p>
+<p class="text-sm italic opacity-60">Stress &amp; Anxiety: Releasing accumulated tension and calming the nervous system.</p>
+</div>
+<!-- Pain Card -->
+<div class="bg-secondary-container rounded-[2rem] p-8 flex flex-col items-center text-center hover:shadow-lg transition-all border border-stone-200/30">
+<div class="w-16 h-16 bg-[#d7c3b0] rounded-full flex items-center justify-center mb-6 text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="healing">healing</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Bolovi u leđima</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Ublažavanje kroničnih bolova u vratu, ramenima i kralježnici.</p>
+<p class="text-sm italic opacity-60">Back Pain: Alleviating chronic pain in neck, shoulders and spine.</p>
+</div>
+<!-- Insomnia Card -->
+<div class="bg-surface-container-high rounded-[2rem] p-8 flex flex-col items-center text-center hover:shadow-lg transition-all border border-stone-200/30">
+<div class="w-16 h-16 bg-outline-variant rounded-full flex items-center justify-center mb-6 text-on-surface-variant">
+<span class="material-symbols-outlined text-3xl" data-icon="bedtime">bedtime</span>
+</div>
+<h3 class="font-headline-md text-headline-md mb-4">Nesanica</h3>
+<p class="font-body-md text-on-surface-variant mb-4">Poboljšanje kvalitete sna i duboka relaksacija cijelog tijela.</p>
+<p class="text-sm italic opacity-60">Insomnia: Improving sleep quality and deep relaxation for the entire body.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Interlude -->
+<section class="h-[530px] relative overflow-hidden">
+<img alt="Calm water surface" class="w-full h-full object-cover" data-alt="Soft ripples on pale water surface with subtle reflections of green leaves, peaceful and abstract, organic texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW-f2buiN8VA_jaqDQk6O2Rz6BGLvcTNR4Vi19wG8SOJGcwOkOYXCN2ZbWLYz9O_DL7Vjmp-Kwk-OoofQe_UOvScGs0DBMPK8cBxiS8CZLXikKPrKpopcYetFe659RP4RbXuJk7g_aTXKI_M80JYLMR3buqL2UzVQ7RGhrkN84hHA2JirspyiqZ5Joh6k3ZWvqagTZSwChDxmMxKnLluKkglYe_6ahfev8yQ-PDjogNygpEiGL_ChJhpEfhfPQOZCOvgxAcOXt9bE"/>
+<div class="absolute inset-0 bg-primary/20 backdrop-grayscale-[0.2]"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="text-center text-white px-8">
+<p class="font-serif italic text-3xl md:text-5xl max-w-3xl leading-relaxed">
+                        "U tišini doticaja, tijelo pronalazi svoj vlastiti glas."
+                    </p>
+<p class="mt-4 font-label-sm tracking-widest">IN THE SILENCE OF TOUCH, THE BODY FINDS ITS OWN VOICE</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-32 bg-[#EFEFE9] dark:bg-stone-950 border-t border-stone-200">
+<div class="max-w-[1200px] mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-12">
+<div>
+<div class="font-serif text-2xl text-[#7D8471] mb-4">Shiatsu Zagreb</div>
+<p class="font-serif text-sm leading-relaxed text-stone-600">
+                    Prostor za iscjeljenje, mir i povratak sebi u centru grada. <br/>
+                    Medulićeva ulica, 10000 Zagreb.
+                </p>
+</div>
+<div class="flex flex-col gap-3 font-serif text-sm">
+<h4 class="text-[#7D8471] font-semibold mb-2">Navigacija</h4>
+<a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">Usluge</a>
+<a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">O nama</a>
+<a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">Kontakt</a>
+<a class="text-stone-500 hover:text-[#7D8471] hover:underline decoration-stone-300" href="#">Privatnost</a>
+</div>
+<div>
+<h4 class="text-[#7D8471] font-semibold mb-4">Pratite nas</h4>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[#7D8471] cursor-pointer" data-icon="photo_camera">photo_camera</span>
+<span class="material-symbols-outlined text-[#7D8471] cursor-pointer" data-icon="mail">mail</span>
+</div>
+<p class="mt-8 text-xs text-stone-400">© 2024 Shiatsu Zagreb Wellness. Sva prava pridržana.</p>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<div class="md:hidden fixed bottom-0 w-full z-50 bg-[#7D8471] rounded-t-2xl shadow-[0_-4px_20px_rgba(125,132,113,0.15)]">
+<div class="flex justify-around items-center w-full pb-safe px-4">
+<button class="flex flex-col items-center justify-center text-white font-bold py-3 active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-serif text-xs font-medium tracking-wide mt-1">Rezerviraj / Book</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/80 py-3 active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-serif text-xs font-medium tracking-wide mt-1">Lokacija</span>
+</button>
+</div>
+</div>
+</body></html>
