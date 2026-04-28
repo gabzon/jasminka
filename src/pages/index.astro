@@ -1,11 +1,33 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import AboutShiatsu from '../components/AboutShiatsu.astro';
+import Benefits from '../components/Benefits.astro';
+import VisualInterlude from '../components/VisualInterlude.astro';
+import AboutMe from '../components/AboutMe.astro';
+import Services from '../components/Services.astro';
+import FAQ from '../components/FAQ.astro';
+import Contact from '../components/Contact.astro';
+import Footer from '../components/Footer.astro';
+import MobileNav from '../components/MobileNav.astro';
+import { getLangFromUrl } from '../i18n';
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+const lang = getLangFromUrl(Astro.url);
 ---
 
-<Layout>
-	<Welcome />
+<Layout lang={lang}>
+  <Header lang={lang} />
+  <main class="pt-20">
+    <Hero lang={lang} />
+    <AboutShiatsu lang={lang} />
+    <Benefits lang={lang} />
+    <VisualInterlude lang={lang} />
+    <AboutMe lang={lang} />
+    <Services lang={lang} />
+    <FAQ lang={lang} />
+    <Contact lang={lang} />
+  </main>
+  <Footer lang={lang} />
+  <MobileNav lang={lang} />
 </Layout>

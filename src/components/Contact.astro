@@ -1,0 +1,116 @@
+---
+import type { Lang } from '../i18n';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section id="contact">
+  <section class="max-w-[1200px] mx-auto px-6 mb-20 text-center py-section-padding">
+    <h1 class="font-headline-xl text-headline-xl text-primary mb-4">{t.contact.headline}</h1>
+    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto italic">{t.contact.subtitle}</p>
+  </section>
+
+  <section class="max-w-[1200px] mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-16 items-start pb-section-padding">
+    <div class="lg:col-span-7 space-y-12">
+      <div class="bg-surface-container-low p-8 md:p-12 rounded-2xl shadow-sm">
+        <h2 class="font-headline-md text-headline-md text-primary mb-8">{t.contact.formTitle}</h2>
+        <form action="mailto:info@shiatsuzagreb.hr" method="POST" enctype="text/plain" class="space-y-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-2">
+              <label class="font-label-sm text-label-sm uppercase text-outline" for="name">{t.contact.nameLabel}</label>
+              <input id="name" name="name" class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors" placeholder={t.contact.namePlaceholder} type="text" />
+            </div>
+            <div class="space-y-2">
+              <label class="font-label-sm text-label-sm uppercase text-outline" for="email">{t.contact.emailLabel}</label>
+              <input id="email" name="email" class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors" placeholder={t.contact.emailPlaceholder} type="email" />
+            </div>
+          </div>
+          <div class="space-y-2">
+            <label class="font-label-sm text-label-sm uppercase text-outline" for="service">{t.contact.serviceLabel}</label>
+            <select id="service" name="service" class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors appearance-none">
+              {t.contact.serviceOptions.map((opt) => (
+                <option>{opt}</option>
+              ))}
+            </select>
+          </div>
+          <div class="space-y-2">
+            <label class="font-label-sm text-label-sm uppercase text-outline" for="message">{t.contact.messageLabel}</label>
+            <textarea id="message" name="message" class="w-full bg-transparent border-b border-outline-variant py-2 focus:border-primary focus:ring-0 transition-colors" placeholder={t.contact.messagePlaceholder} rows="4"></textarea>
+          </div>
+          <button class="bg-primary text-on-primary font-headline-xl px-10 py-4 rounded-full hover:bg-primary-container transition-all shadow-md active:scale-95" type="submit">{t.contact.submit}</button>
+        </form>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="p-8 border border-outline-variant rounded-2xl hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary mb-4 text-3xl">mail</span>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2">{t.contact.emailTitle}</h3>
+          <p class="font-body-md text-on-surface-variant">{t.contact.emailValue}</p>
+        </div>
+        <div class="p-8 border border-outline-variant rounded-2xl hover:bg-surface-container transition-colors">
+          <span class="material-symbols-outlined text-primary mb-4 text-3xl">call</span>
+          <h3 class="font-headline-md text-headline-md text-primary mb-2">{t.contact.phoneTitle}</h3>
+          <p class="font-body-md text-on-surface-variant">{t.contact.phoneValue}</p>
+        </div>
+        <div class="md:col-span-2 p-8 bg-secondary-container/30 rounded-2xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div>
+            <h3 class="font-headline-md text-headline-md text-tertiary mb-1">{t.contact.whatsappTitle}</h3>
+            <p class="text-sm text-on-secondary-container">{t.contact.whatsappSubtitle}</p>
+          </div>
+          <a class="bg-[#25D366] text-white p-4 rounded-full shadow-lg hover:opacity-90 transition-opacity flex items-center justify-center shrink-0" href="#">
+            <span class="material-symbols-outlined text-3xl">chat</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 space-y-12">
+      <div class="space-y-6">
+        <h2 class="font-headline-md text-headline-md text-primary">{t.contact.locationHeadline}</h2>
+        <div class="rounded-2xl overflow-hidden aspect-square border border-outline-variant relative">
+          <img alt="Map location" class="w-full h-full object-cover grayscale-[0.5]" src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=800&q=80" />
+          <div class="absolute inset-0 bg-primary/10 flex items-center justify-center">
+            <div class="bg-white p-4 rounded-xl shadow-2xl flex items-center gap-3">
+              <span class="material-symbols-outlined text-error">location_on</span>
+              <div>
+                <p class="font-bold text-sm">{t.contact.locationName}</p>
+                <p class="text-xs text-stone-500">{t.contact.locationAddress}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 p-4">
+          <span class="material-symbols-outlined text-primary">directions_walk</span>
+          <p class="text-sm text-on-surface-variant">{t.contact.locationNote}</p>
+        </div>
+      </div>
+
+      <div class="space-y-6 pt-8 border-t border-outline-variant">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline-md text-headline-md text-primary">Instagram {t.contact.instagramHandle}</h2>
+          <span class="material-symbols-outlined text-tertiary">open_in_new</span>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <div class="aspect-square rounded-lg overflow-hidden group relative">
+            <img alt="Instagram" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&q=80" />
+          </div>
+          <div class="aspect-square rounded-lg overflow-hidden group relative">
+            <img alt="Instagram" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?w=400&q=80" />
+          </div>
+          <div class="aspect-square rounded-lg overflow-hidden group relative">
+            <img alt="Instagram" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400&q=80" />
+          </div>
+          <div class="aspect-square rounded-lg overflow-hidden group relative">
+            <img alt="Instagram" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&q=80" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</section>

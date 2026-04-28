@@ -1,0 +1,128 @@
+---
+import type { Lang } from '../i18n';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section id="services">
+  <div class="max-w-[1200px] mx-auto px-6 py-section-padding">
+    <div class="flex flex-col md:flex-row gap-gutter items-center mb-section-padding">
+      <div class="md:w-1/2 space-y-stack-sm">
+        <span class="text-label-sm font-label-sm text-tertiary uppercase tracking-widest">{t.services.label}</span>
+        <h1 class="text-headline-xl font-headline-xl text-on-surface">{t.services.headline}</h1>
+        <p class="text-body-lg font-body-lg text-on-surface-variant max-w-md">{t.services.subtitle}</p>
+      </div>
+      <div class="md:w-1/2 relative aspect-[4/3] rounded-3xl overflow-hidden shadow-sm">
+        <img alt="Shiatsu treatment atmosphere" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?w=800&q=80" />
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+      <div class="md:col-span-8 bg-surface-container rounded-3xl p-stack-md flex flex-col justify-between hover:shadow-md transition-shadow">
+        <div>
+          <div class="flex justify-between items-start mb-stack-sm">
+            <h3 class="text-headline-md font-headline-md">{t.services.shiatsu60.title}</h3>
+            <span class="text-headline-md font-headline-md text-tertiary">{t.services.shiatsu60.price}</span>
+          </div>
+          <p class="text-body-md font-body-md text-on-surface-variant mb-6">{t.services.shiatsu60.description}</p>
+        </div>
+        <a href="#contact" class="self-start px-8 py-3 bg-primary text-on-primary rounded-full font-label-sm uppercase tracking-wider hover:opacity-90 transition-opacity">{t.services.shiatsu60.cta}</a>
+      </div>
+
+      <div class="md:col-span-4 bg-secondary-container rounded-3xl p-stack-md flex flex-col justify-between border border-outline-variant/20">
+        <div>
+          <h3 class="text-headline-md font-headline-md mb-2">{t.services.shiatsu30.title}</h3>
+          <p class="text-body-md font-body-md text-on-secondary-container mb-4">{t.services.shiatsu30.subtitle}</p>
+          <span class="text-headline-lg font-headline-lg text-secondary">{t.services.shiatsu30.price}</span>
+        </div>
+        <p class="font-body-md text-sm mt-6 text-on-secondary-container/80">{t.services.shiatsu30.description}</p>
+      </div>
+
+      <div class="md:col-span-4 bg-tertiary-fixed rounded-3xl p-stack-md relative overflow-hidden">
+        <div class="relative z-10">
+          <span class="inline-block px-3 py-1 bg-tertiary text-white text-[10px] rounded-full mb-stack-sm uppercase font-bold">{t.services.package5.badge}</span>
+          <h3 class="text-headline-md font-headline-md text-on-tertiary-fixed mb-2">{t.services.package5.title}</h3>
+          <p class="text-headline-lg font-headline-lg text-on-tertiary-fixed-variant mb-4">{t.services.package5.price}</p>
+          <p class="font-body-md text-on-tertiary-fixed-variant/70 italic">{t.services.package5.description}</p>
+        </div>
+        <div class="absolute -bottom-10 -right-10 opacity-20">
+          <span class="material-symbols-outlined text-[120px]">loyalty</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-8 bg-surface-container-high rounded-3xl p-stack-md flex flex-col md:flex-row gap-gutter">
+        <div class="md:w-1/2">
+          <h3 class="text-headline-md font-headline-md mb-4">{t.services.facial.title}</h3>
+          <p class="font-body-md text-on-surface-variant">{t.services.facial.description}</p>
+          <div class="mt-8">
+            <span class="text-headline-md font-headline-md text-primary">{t.services.facial.price}</span>
+          </div>
+        </div>
+        <div class="md:w-1/2 h-48 md:h-full rounded-2xl overflow-hidden">
+          <img alt="Facial Shiatsu" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80" />
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section class="bg-surface-container-low py-section-padding">
+    <div class="max-w-[1200px] mx-auto px-6">
+      <div class="text-center mb-stack-lg">
+        <h2 class="text-headline-lg font-headline-lg mb-4">{t.services.conditions.headline}</h2>
+      </div>
+      <div class="grid grid-cols-2 md:grid-cols-5 gap-stack-md text-center">
+        <div class="space-y-4">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto shadow-sm">
+            <span class="material-symbols-outlined text-primary">psychology</span>
+          </div>
+          <h4 class="font-headline-md text-[18px]">{t.services.conditions.stress}</h4>
+        </div>
+        <div class="space-y-4">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto shadow-sm">
+            <span class="material-symbols-outlined text-primary">battery_0_bar</span>
+          </div>
+          <h4 class="font-headline-md text-[18px]">{t.services.conditions.burnout}</h4>
+        </div>
+        <div class="space-y-4">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto shadow-sm">
+            <span class="material-symbols-outlined text-primary">bedtime</span>
+          </div>
+          <h4 class="font-headline-md text-[18px]">{t.services.conditions.insomnia}</h4>
+        </div>
+        <div class="space-y-4">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto shadow-sm">
+            <span class="material-symbols-outlined text-primary">healing</span>
+          </div>
+          <h4 class="font-headline-md text-[18px]">{t.services.conditions.pain}</h4>
+        </div>
+        <div class="space-y-4">
+          <div class="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto shadow-sm">
+            <span class="material-symbols-outlined text-primary">favorite</span>
+          </div>
+          <h4 class="font-headline-md text-[18px]">{t.services.conditions.emotions}</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-[1200px] mx-auto px-6 py-section-padding">
+    <div class="bg-primary p-12 rounded-[40px] text-on-primary flex flex-col md:flex-row items-center gap-12">
+      <div class="md:w-1/3">
+        <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-primary-container">
+          <img alt="Testimonial" class="w-full h-full object-cover" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=200&q=80" />
+        </div>
+      </div>
+      <div class="md:w-2/3">
+        <span class="material-symbols-outlined text-primary-fixed text-4xl mb-6">format_quote</span>
+        <p class="text-headline-md font-headline-md italic mb-6">{t.services.testimonial.quote}</p>
+        <p class="font-label-sm uppercase tracking-widest text-primary-fixed">{t.services.testimonial.attribution}</p>
+      </div>
+    </div>
+  </section>
+</section>

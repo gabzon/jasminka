@@ -1,0 +1,29 @@
+---
+import type { Lang } from '../i18n';
+import { useTranslations } from '../i18n';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const t = useTranslations(lang);
+---
+
+<section class="relative min-h-[751px] flex items-center overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img alt="Shiatsu treatment atmosphere" class="w-full h-full object-cover opacity-60" src="https://images.unsplash.com/photo-1580619305218-8423a7ef79b4?w=1200&q=80" />
+    <div class="absolute inset-0 bg-gradient-to-r from-background via-background/40 to-transparent"></div>
+  </div>
+  <div class="relative z-10 max-w-[1200px] mx-auto px-8 w-full">
+    <div class="max-w-2xl">
+      <span class="font-label-sm text-label-sm text-primary tracking-[0.2em] mb-4 block">{t.hero.welcome}</span>
+      <h1 class="font-headline-xl text-headline-xl text-on-surface mb-6 leading-tight">{t.hero.headline}</h1>
+      <p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">{t.hero.subheadline}</p>
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="#contact" class="bg-primary text-on-primary px-8 py-4 rounded-full font-label-sm hover:bg-primary-container transition-all shadow-lg shadow-primary/20 text-center">{t.hero.ctaBook}</a>
+        <a href="#about-shiatsu" class="border border-outline text-primary px-8 py-4 rounded-full font-label-sm hover:bg-surface-variant transition-all text-center">{t.hero.ctaLearn}</a>
+      </div>
+    </div>
+  </div>
+</section>
