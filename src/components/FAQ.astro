@@ -10,7 +10,7 @@ const { lang } = Astro.props;
 const t = useTranslations(lang);
 ---
 
-<section id="faq" class="max-w-[800px] mx-auto px-6 py-section-padding">
+<section id="faq" class="max-w-[800px] mx-auto px-6 py-section-padding fade-in">
   <h2 class="text-headline-lg font-headline-lg mb-stack-lg text-center">{t.faq.headline}</h2>
   <div class="space-y-0">
     {t.faq.items.map((item, i) => (
