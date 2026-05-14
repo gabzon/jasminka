@@ -21,15 +21,77 @@ const en = {
   aboutShiatsu: {
     label: 'WHAT IS SHIATSU',
     headline: 'What is Shiatsu?',
-    quote: '"Healing through touch that listens."',
-    description: 'Shiatsu is a holistic method originating from Japan, based on the principles of Traditional Chinese Medicine. Through gentle pressure with thumbs, palms, and elbows, we stimulate the body\'s natural self-healing capacity.',
+    description: [
+      'Shiatsu is a holistic method originating from Japan, based on the principles of Traditional Chinese Medicine. Through gentle pressure with thumbs, palms, and elbows, we stimulate the body\'s natural self-healing capacity.',
+    ],
   },
   benefits: {
     headline: 'Treatment Benefits',
-    subtitle: 'Your path to holistic health',
+    subtitle: 'Shiatsu can provide support for...',
     stress: { title: 'Stress & Anxiety', description: 'Releasing accumulated tension and calming the nervous system.' },
     pain: { title: 'Back Pain', description: 'Alleviating chronic pain in neck, shoulders and spine.' },
     insomnia: { title: 'Insomnia', description: 'Improving sleep quality and deep relaxation for the entire body.' },
+    categories: [
+      {
+        title: 'Body & Pain',
+        icon: 'fitness_center',
+        items: [
+          'Back pain',
+          'Neck/spine injury and stiffness',
+          'Joint pain and reduced mobility',
+          'Headaches & migraines',
+        ],
+      },
+      {
+        title: 'Sleep, Energy & Recovery',
+        icon: 'energy',
+        items: [
+          'Insomnia',
+          'Chronic fatigue',
+          'Burnout',
+          'Lack of willpower',
+          'Preparation for surgery & post-surgery recovery',
+        ],
+      },
+      {
+        title: 'Digestion & Metabolism',
+        icon: 'restaurant',
+        items: [
+          'Digestive issues',
+          'Bloating',
+          'Constipation',
+          'Irritable bowel syndrome',
+        ],
+      },
+      {
+        title: 'Emotional & Spiritual Health',
+        icon: 'self_improvement',
+        items: [
+          'Depression',
+          'Anxiety',
+          'Panic attacks',
+          'Emotional issues',
+          'Spiritual concerns',
+        ],
+      },
+      {
+        title: "Women's Health",
+        icon: 'female',
+        items: [
+          'Menstrual issues',
+          'Perimenopause',
+          'Menopause',
+        ],
+      },
+      {
+        title: 'Immunity',
+        icon: 'shield',
+        items: [
+          'Immunity issues',
+          'MS',
+        ],
+      },
+    ],
   },
   interlude: {
     quote: '"In the silence of touch, the body finds its own voice."',
@@ -39,7 +101,12 @@ const en = {
     label: 'MY STORY',
     headline: 'A journey from unrest to presence.',
     quote: '"Shiatsu is not just a technique; it is a dialogue through touch that returns the body to a state of natural balance."',
-    story1: 'For years, I navigated the high-pressure corporate world, ignoring the subtle signals my body was sending. Burnout wasn\'t a sudden event, but a slow disconnection from myself until my body finally demanded silence.',
+    story: [
+      'I became a shiatsu practitioner after shiatsu helped me long ago with emotional and health challenges. After 20 years of office work and chronic exhaustion, I felt a strong calling toward working with the body — I was searching for meaning, something real and alive, and I found it in bodywork.',
+      'Through experiences like tango, physiotherapy and osteopathy, and supporting family members with their health issues, I became fascinated by working with the body and realized that this is what truly interests and fulfills me. In search of change, I discovered shiatsu. Through working with the body and touch, I felt how deep and healing that connection can be.',
+      'Today I do work that has purpose — I help people relax, feel their body, and return to inner balance. I am finally where I need to be.',
+      'I work with people of all age groups.',
+    ],
     discovery: {
       headline: 'Discovering Shiatsu',
       description: 'My healing journey began with my first Shiatsu treatment. For the first time in many years, I felt a deep silence within myself. That moment of presence changed my career and life philosophy.',
@@ -86,14 +153,6 @@ const en = {
       description: 'Shiatsu facial techniques to boost circulation and natural radiance.',
       price: 'On request',
     },
-    conditions: {
-      headline: 'When can Shiatsu provide support?',
-      stress: 'Stress',
-      burnout: 'Burnout',
-      insomnia: 'Insomnia',
-      pain: 'Pain',
-      emotions: 'Emotions',
-    },
     testimonial: {
       quote: '"After just one Shiatsu treatment, my chronic back pain disappeared. An incredible experience of peace."',
       attribution: '— Marija J., Zagreb',
@@ -103,10 +162,10 @@ const en = {
     headline: 'Frequently Asked Questions',
     items: [
       { q: 'What to wear for Shiatsu?', a: 'Shiatsu is performed over clothing. Please wear comfortable cotton clothes and clean socks.' },
-      { q: 'How often should I come?', a: 'For chronic issues, we recommend a series of 5 treatments once a week.' },
-      { q: 'Is Shiatsu painful?', a: 'No. The pressure is adapted to each client. It can be intense but should never be painful.' },
+      { q: 'How often should I come?', a: 'We encourage you to book at least 3 treatments initially, spaced one week apart, especially if you have a long-standing issue. This will help you better assess how Shiatsu can help you. Shiatsu is enough to receive once a week so you have a chance to integrate the effects. If you want to see cumulative improvement, come more often. The benefits will likely last longer each time you have a treatment.' },
+      { q: 'What does it feel like?', a: 'Different types of touch can evoke different sensations in your body. Some people feel very light, as if a deep awareness is penetrating their body, drawing attention and dispersing tension. Shiatsu can also include firm and strong pressure if you want it and it is recommended. This helps to relax stiff joints and release tense muscles. In some places, Shiatsu can be calm and soft, with a feeling of being embraced. There are no sudden movements. Comfort is the most important thing and, if you enjoy touch, Shiatsu encourages a deep sense of relaxation.' },
       { q: 'Who can receive Shiatsu?', a: 'Shiatsu is suitable for all ages. Contraindications include acute inflammation, fever, or severe heart conditions.' },
-      { q: 'What does a treatment look like?', a: 'The treatment begins with a brief consultation, followed by treatment on a futon in a pleasant atmosphere. The client remains clothed throughout.' },
+      { q: 'What does a treatment look like?', a: 'At the beginning of each treatment we talk about why you came - all information about you is considered relevant, because Shiatsu is a form of holistic therapy. The practical part takes up most of the time, and at the end there is also time for feedback and questions. Sometimes you will feel the benefits immediately, and sometimes changes will happen gradually. Some clients feel energy gently rise in the body and flood them. Sometimes they feel a change in their emotional state.' },
     ],
   },
   contact: {
