@@ -55,7 +55,7 @@ src/
 - [ ] **Step 1: Install dependencies**
 
 ```bash
-npx astro add tailwind sitemap --yes
+pnpm dlx astro add tailwind sitemap --yes
 ```
 
 Expected: `@astrojs/tailwind`, `tailwindcss`, `@astrojs/sitemap` added to dependencies.
@@ -220,7 +220,7 @@ export default defineConfig({
 
 - [ ] **Step 5: Verify dev server starts**
 
-Run: `npm run dev`
+Run: `pnpm run dev`
 Expected: Server starts on `localhost:4321` without errors.
 
 - [ ] **Step 6: Commit**
@@ -418,7 +418,7 @@ export function useTranslations(lang: Lang) {
 
 - [ ] **Step 4: Verify TypeScript compiles**
 
-Run: `npx astro check`
+Run: `pnpm dlx astro check`
 Expected: No type errors in i18n files.
 
 - [ ] **Step 5: Commit**
@@ -488,7 +488,7 @@ const altPath = lang === 'hr' ? '/en/' : '/';
 
 - [ ] **Step 3: Verify dev server renders empty page**
 
-Run: `npm run dev`
+Run: `pnpm run dev`
 Expected: Empty page at `localhost:4321` with correct `<html lang="hr">` and Google Fonts loaded.
 
 - [ ] **Step 4: Commit**
@@ -524,7 +524,7 @@ Include a `<script>` tag for:
 
 - [ ] **Step 2: Verify header renders at top of page**
 
-Run: `npm run dev`
+Run: `pnpm run dev`
 Expected: Fixed header with "Shiatsu Zagreb" brand, nav links, and HR | EN toggle visible.
 
 - [ ] **Step 3: Commit**
@@ -870,7 +870,7 @@ Same structure as `index.astro` but with `lang="en"` passed to every component.
 
 - [ ] **Step 3: Verify both routes render**
 
-Run: `npm run dev`
+Run: `pnpm run dev`
 Expected: Full page at `/` with all sections in Croatian. Full page at `/en/` with all sections in English.
 
 - [ ] **Step 4: Commit**
@@ -984,7 +984,7 @@ git add -A && git commit -m "feat: scroll animations, skip-to-content, and reduc
 
 - [ ] **Step 3: Verify build produces correct meta tags**
 
-Run: `npm run build && grep -c "og:title" dist/index.html`
+Run: `pnpm run build && grep -c "og:title" dist/index.html`
 Expected: Count of 1 or more.
 
 - [ ] **Step 4: Commit**
@@ -1003,7 +1003,7 @@ git add -A && git commit -m "feat: SEO structured data and Open Graph tags"
 - [ ] **Step 1: Run production build**
 
 ```bash
-npm run build
+pnpm run build
 ```
 
 Expected: Build completes without errors.
@@ -1011,7 +1011,7 @@ Expected: Build completes without errors.
 - [ ] **Step 2: Preview production build**
 
 ```bash
-npm run preview
+pnpm run preview
 ```
 
 Expected: Full site renders at localhost, all sections visible, navigation works, language toggle switches between HR and EN.

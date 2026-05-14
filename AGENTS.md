@@ -4,8 +4,8 @@ Astro 6 static site for a Croatian shiatsu/wellness solopreneur. Bilingual (Croa
 
 ## Commands
 
-- `npm run dev` — dev server on `localhost:4321`
-- `npm run build` — production build to `./dist/`
+- `pnpm run dev` — dev server on `localhost:4321`
+- `pnpm run build` — production build to `./dist/`
 
 No linter, formatter, or test runner is configured yet.
 
