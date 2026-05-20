@@ -1,4 +1,5 @@
 ---
+import { ChevronDown } from 'lucide-astro';
 import type { Lang } from '../i18n';
 import { useTranslations } from '../i18n';
 
@@ -22,7 +23,9 @@ const t = useTranslations(lang);
           data-faq-trigger
         >
           <span class="text-headline-md font-headline-md text-sm md:text-lg pr-4">{item.q}</span>
-          <span class="material-symbols-outlined text-primary shrink-0 transition-transform duration-200" data-faq-icon>expand_more</span>
+          <span class="text-primary shrink-0 transition-transform duration-200" data-faq-icon>
+            <ChevronDown size={24} />
+          </span>
         </button>
         <div
           id={`faq-answer-${i}`}

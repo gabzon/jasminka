@@ -25,7 +25,7 @@ const hr = {
     headline: "Što je Shiatsu?",
     description: [
       "Shiatsu je preventivna, komplementarna terapija koja pomaže održavanju i promicanju zdravlja.",
-      "Japanska riječ, Shiatsu, znači pritisak palcem ili prstom. Dio je istočnoazijske tradicije koja crpi inspiraciju iz tradicionalne kineske i japanske filozofije, teorije i prakse pronalaženja i održavanja ravnoteže Ki (poznate i kao chi ili qi) kako bi se održalo i postiglo blagostanje.",
+      "Japanska riječ, Shiatsu, znači pritisak palcem ili prstom. Dio je istočnoazijske tradicije koja crpi inspiraciju iz tradicionalne kineske i japanske filozofije, teorije i prakse pronalaženja i održavanja ravnoteže Qi (poznate i kao chi ili qi) kako bi se održalo i postiglo blagostanje.",
       "Većina ljudi smatra da je Shiatsu duboko opuštajuće iskustvo. Dolaze na seansu kako bi se opustili, oslobodili stresa i pronašli ravnotežu u svakodnevnom životu. To je holistička terapija koja poštuje sve aspekte pojedinca. Shiatsu je jedinstvena fizikalna terapija namijenjena poticanju naše urođene sposobnosti da se sami izliječimo.",
       "Shiatsu koristi iste Qi meridijane kao i akupunktura, osim što je stimulacija ručna. Shiatsu tretira slične probleme kao i akupunktura.",
     ],
@@ -94,19 +94,7 @@ const hr = {
       {
         title: "Žensko zdravlje",
         icon: "female",
-        items: [
-          "Menstrualni problemi",
-          "Perimenopauza",
-          "Menopauza",
-        ],
-      },
-      {
-        title: "Imunitet",
-        icon: "shield",
-        items: [
-          "Problemi s imunitetom",
-          "MS",
-        ],
+        items: ["Menstrualni problemi", "Perimenopauza", "Menopauza"],
       },
     ],
   },
@@ -193,7 +181,7 @@ const hr = {
       },
       {
         q: "Koliko često trebam dolaziti?",
-        a: "Potičemo vas da u početku rezervirate barem 3 tretmana, u intervalima od tjedan dana, posebno ako imate problem koji postoji već dugo. To će vam omogućiti da bolje procijenite kako Vam Shiatsu može pomoći. Shiatsu je dovoljno primati jednom tjedno kako biste imali priliku integrirati učinke. Ako želite vidjeti kumulativno poboljšanje, dođite više puta. Vjerojatno će dobrobiti trajati dulje svaki put kada imate tretman.",
+        a: "Predlažem da u početku rezervirate barem 3 tretmana, u intervalima od tjedan dana, posebno ako imate problem koji postoji već dugo. To će vam omogućiti da bolje procijenite kako Vam Shiatsu može pomoći. Shiatsu je dovoljno primati jednom tjedno kako biste imali priliku integrirati učinke. Ako želite vidjeti kumulativno poboljšanje, dođite više puta. Vjerojatno će dobrobiti trajati dulje svaki put kada imate tretman.",
       },
       {
         q: "Kakav je osjećaj?",
@@ -201,7 +189,7 @@ const hr = {
       },
       {
         q: "Tko može primiti Shiatsu?",
-        a: "Shiatsu je pogodan za sve dobi. Kontraindikacije uključuju akutne upale, temperaturu ili teška srčana oboljenja.",
+        a: "Shiatsu je pogodan za sve dobi. Kontraindikacije uključuju zarazne bolesti, akutne upale, temperaturu, onkološke bolesti ili teška srčana oboljenja.",
       },
       {
         q: "Kako izgleda tretman?",

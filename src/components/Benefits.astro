@@ -1,4 +1,5 @@
 ---
+import { Wind, HeartPulse, Moon, Dumbbell, Zap, Utensils, Brain, VenusAndMars } from 'lucide-astro';
 import type { Lang } from '../i18n';
 import { useTranslations } from '../i18n';
 
@@ -12,26 +13,34 @@ const t = useTranslations(lang);
 const featured = [
   {
     key: 'stress' as const,
-    icon: 'air',
+    Icon: Wind,
     bg: 'bg-primary-fixed',
     iconColor: 'text-primary',
     cardBg: 'bg-surface-container',
   },
   {
     key: 'pain' as const,
-    icon: 'healing',
+    Icon: HeartPulse,
     bg: 'bg-secondary-fixed-dim',
     iconColor: 'text-secondary',
     cardBg: 'bg-secondary-container',
   },
   {
     key: 'insomnia' as const,
-    icon: 'bedtime',
+    Icon: Moon,
     bg: 'bg-outline-variant',
     iconColor: 'text-on-surface-variant',
     cardBg: 'bg-surface-container-high',
   },
 ];
+
+const categoryIcons: Record<string, typeof Dumbbell> = {
+  fitness_center: Dumbbell,
+  energy: Zap,
+  restaurant: Utensils,
+  self_improvement: Brain,
+  female: VenusAndMars,
+};
 ---
 
 <section class="py-section-padding bg-background fade-in">
@@ -42,21 +51,22 @@ const featured = [
     </div>
 
     {/* Tier 1: Featured Cards */}
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+    <!-- <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
       {featured.map((card) => (
         <div class={`${card.cardBg} rounded-[2rem] p-8 flex flex-col items-center text-center hover:shadow-lg transition-all border border-stone-200/30`}>
           <div class={`w-16 h-16 ${card.bg} rounded-full flex items-center justify-center shrink-0 aspect-square mb-6 ${card.iconColor}`}>
-            <span class="material-symbols-outlined text-3xl">{card.icon}</span>
+            <card.Icon size={30} />
           </div>
           <h3 class="font-headline-md text-headline-md mb-4">{t.benefits[card.key].title}</h3>
           <p class="font-body-md text-on-surface-variant">{t.benefits[card.key].description}</p>
         </div>
       ))}
-    </div>
+    </div> -->
 
     {/* Tier 2: Category Cards */}
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
       {t.benefits.categories.map((cat, index) => {
+        const IconComponent = categoryIcons[cat.icon];
         const palettes = [
           { bg: 'bg-surface-container', iconBg: 'bg-primary-fixed', iconColor: 'text-primary' },
           { bg: 'bg-secondary-container', iconBg: 'bg-secondary-fixed-dim', iconColor: 'text-secondary' },
@@ -69,7 +79,7 @@ const featured = [
           <div class={`${p.bg} rounded-[2rem] p-8 hover:shadow-lg transition-all border border-stone-200/30`}>
             <div class="flex items-center gap-4 mb-6">
               <div class={`w-12 h-12 ${p.iconBg} rounded-full flex items-center justify-center shrink-0 aspect-square ${p.iconColor}`}>
-                <span class="material-symbols-outlined text-2xl">{cat.icon}</span>
+                {IconComponent && <IconComponent size={24} />}
               </div>
               <h3 class="font-headline-md text-headline-md">{cat.title}</h3>
             </div>

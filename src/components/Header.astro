@@ -1,4 +1,5 @@
 ---
+import { Menu } from 'lucide-astro';
 import type { Lang } from '../i18n';
 import { useTranslations } from '../i18n';
 
@@ -16,7 +17,7 @@ const altPath = lang === 'hr' ? '/en/' : '/';
   <div class="max-w-[1200px] mx-auto px-6 py-4 flex justify-between items-center w-full">
     <div class="flex items-center gap-4">
       <button id="mobile-menu-btn" class="md:hidden" aria-label="Menu">
-        <span class="material-symbols-outlined text-[#7D8471]">menu</span>
+        <Menu class="text-[#7D8471]" size={24} />
       </button>
       <a href={lang === 'hr' ? '/' : '/en/'} class="font-headline-xl italic text-xl tracking-widest text-[#7D8471]">Shiatsu Zagreb</a>
     </div>

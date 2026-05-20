@@ -1,4 +1,5 @@
 ---
+import { Camera, Mail } from 'lucide-astro';
 import type { Lang } from '../i18n';
 import { useTranslations } from '../i18n';
 
@@ -27,8 +28,8 @@ const altLang = lang === 'hr' ? 'en' : 'hr';
     <div>
       <h4 class="text-[#7D8471] font-semibold mb-4">{t.footer.followUs}</h4>
       <div class="flex gap-4">
-        <a href="#" class="material-symbols-outlined text-[#7D8471] cursor-pointer hover:opacity-70 transition-opacity">photo_camera</a>
-        <a href="mailto:info@shiatsuzagreb.hr" class="material-symbols-outlined text-[#7D8471] cursor-pointer hover:opacity-70 transition-opacity">mail</a>
+        <a href="#" class="text-[#7D8471] cursor-pointer hover:opacity-70 transition-opacity"><Camera size={20} /></a>
+        <a href="mailto:info@shiatsuzagreb.hr" class="text-[#7D8471] cursor-pointer hover:opacity-70 transition-opacity"><Mail size={20} /></a>
       </div>
       <p class="mt-8 text-xs text-stone-400">{t.footer.copyright}</p>
     </div>
