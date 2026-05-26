@@ -16,7 +16,7 @@ const en = {
     welcome: "WELCOME",
     headline: "From burnout to balance through Shiatsu.",
     subheadline:
-      "Find peace in the heart of Zagreb. Traditional Japanese art of touch for your modern balance.",
+      "Find peace in the heart of Zagreb. Traditional Japanese art of touch for your balance.",
     ctaBook: "Book a Treatment",
     ctaLearn: "Learn More",
   },
@@ -129,7 +129,7 @@ const en = {
         "My approach is professional yet deeply compassionate. I focus on grounding — helping clients feel solid ground beneath their feet again, reducing the noise of modern life.",
     },
     closingQuote:
-      "Healing is not a destination, but a homecoming — to your own body.",
+      "Healing is not a destination, but coming home— to your own body.",
     closingAttribution: "A HOMECOMING",
   },
   services: {
@@ -177,7 +177,7 @@ const en = {
       },
       {
         q: "How often should I come?",
-        a: "We encourage you to book at least 3 treatments initially, spaced one week apart, especially if you have a long-standing issue. This will help you better assess how Shiatsu can help you. Shiatsu is enough to receive once a week so you have a chance to integrate the effects. If you want to see cumulative improvement, come more often. The benefits will likely last longer each time you have a treatment.",
+        a: "We encourage you to book at least 3 treatments initially, spaced one week apart, especially if you have a long-standing issue. This will help you better assess how Shiatsu can help you. It is enough to receive once a week so you have a chance to integrate the effects. If you want to see cumulative improvement, come more often. The benefits will likely last longer each time you have a treatment.",
       },
       {
         q: "What does it feel like?",
