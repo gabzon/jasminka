@@ -232,7 +232,7 @@ const hr = {
   },
   footer: {
     tagline: "Prostor za iscjeljenje, mir i povratak sebi u centru grada.",
-    address: "Medulićeva ulica, 10000 Zagreb.",
+    address: "Zaharova ulica, 10000 Zagreb.",
     navigation: "Navigacija",
     followUs: "Pratite nas",
     copyright: "© 2024 Shiatsu Zagreb Wellness. Sva prava pridržana.",

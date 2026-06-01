@@ -177,7 +177,7 @@ const en = {
       },
       {
         q: "How often should I come?",
-        a: "We encourage you to book at least 3 treatments initially, spaced one week apart, especially if you have a long-standing issue. This will help you better assess how Shiatsu can help you. It is enough to receive once a week so you have a chance to integrate the effects. If you want to see cumulative improvement, come more often. The benefits will likely last longer each time you have a treatment.",
+        a: "We encourage you to book at least 3 treatments initially, spaced one week apart, especially if you have a long-standing issue. This will help you better assess how Shiatsu can help you. It is enough to receive shiatsu once a week so you have a chance to integrate the effects. If you want to see cumulative improvement, come more often. The benefits will likely last longer each time you have a treatment.",
       },
       {
         q: "What does it feel like?",
@@ -229,7 +229,7 @@ const en = {
   footer: {
     tagline:
       "A space for healing, peace and coming home to yourself in the city center.",
-    address: "Medulićeva Street, 10000 Zagreb.",
+    address: "Zaharova Street, 10000 Zagreb.",
     navigation: "Navigation",
     followUs: "Follow Us",
     copyright: "© 2024 Shiatsu Zagreb Wellness. All rights reserved.",
